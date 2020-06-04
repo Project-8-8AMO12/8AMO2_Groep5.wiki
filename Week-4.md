@@ -1,5 +1,5 @@
 # Momand
-**Wat heb je sinds de vorige stand-up gedaan?**
+**Wat heb je sinds de vorige stand-up gedaan?**<br>
 we deden geen stand-up
 
 **Wat ga je vandaag doen?**

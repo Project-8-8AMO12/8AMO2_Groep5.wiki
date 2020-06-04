@@ -22,8 +22,8 @@ werken met git via de CMD
 **Wat heb je sinds de vorige stand-up gedaan?**<br>
 we hielden geen stand-up
 
-**Wat ga je vandaag 
+**Wat ga je vandaag<br>
 verder met project
 
-**Verwacht obstakels/problemen zie je? Kan het team je helpen?**
+**Verwacht obstakels/problemen zie je? Kan het team je helpen?**<br>
 git

@@ -24,4 +24,5 @@ Wij hebben gekozen voor github desktop omdat wij al eerder hebben gewerkt met gi
 
 # Laravel Repo
 Gedaan door: Momand Wiar
-Eerst heb ik de repository gecloned en een develop branch aangemaakt in de masters branch. Vervolgens heb ik een nieuwe laravel app gedownload op de plek waar de develop branch zit. Daarna heb ik alles gepushed.
+Ik was al verkeerd begonnen met dit project. ik had mijn eigen repo gemaakt en daarin de docenten en de teamleden uitgenodigd. toen ik wist dat we hier moesten werken had ik een branch develop aangemaakt om vervolgens alles hierin te pushen. de werk dat ik had gemaakt ik mijn eigen repo kan je terug vinden via deze link<br>
+- https://github.com/MomandWiar/imkersLeiden

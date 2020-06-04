@@ -18,9 +18,12 @@ verder gaan met project en issues oplossen
 **Verwacht obstakels/problemen zie je? Kan het team je helpen?**<br>
 werken met git via de CMD
 
-# Naam
-**Wat heb je sinds de vorige stand-up gedaan?**
+# Ilias
+**Wat heb je sinds de vorige stand-up gedaan?**<br>
+we hielden geen stand-up
 
 **Wat ga je vandaag 
+verder met project
 
 **Verwacht obstakels/problemen zie je? Kan het team je helpen?**
+git

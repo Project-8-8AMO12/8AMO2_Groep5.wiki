@@ -1,12 +1,12 @@
 Zie document: Project 8 Backend 01 Oriëntatie
 
 # Takenlijst
-Gedaan door: Tolga en Momand
+Gedaan door: Tolga en Momand<br>
 De takenlijst is kort en te realizeren in een paar uur. Verder is de omschrijving duidelijk en kort.
 
 # Actoren en rechten
-Gedaan door: Tolga Guler
-Admin niveau	Rechten
+Gedaan door: Tolga Guler<br>
+Admin niveau Rechten<br>
 1.	Bezoeker	Recht om rond te kijken en om lid te worden.
 2.	Lid	Recht om een magazine te downloaden
 3.	Eigenaar	Recht om een magazine te uploaden en downloaden en kan inhoud op alle pagina’s veranderen.
@@ -14,15 +14,15 @@ Admin niveau	Rechten
 
 
 # Evaluatie Oefen-repository aanmaken
-Gedaan door: Ilias
+Gedaan door: Ilias<br>
 Alles ging goed. We make gebruik van de desktop app github desktop omdat we daar al eerder mee gewerkt hebben
 Momand en Tolga hadden al verstand van github. Ik heb er niet veel verstand van.
 
 # Desktop App
-Gedaan door: Tolga Guler
+Gedaan door: Tolga Guler<br>
 Wij hebben gekozen voor github desktop omdat wij al eerder hebben gewerkt met github desktop. Vandaar weten wij hoe github desktop werkt en hoe we het gebruiken.
 
 # Laravel Repo
-Gedaan door: Momand Wiar
+Gedaan door: Momand Wiar<br>
 Ik was al verkeerd begonnen met dit project. ik had mijn eigen repo gemaakt en daarin de docenten en de teamleden uitgenodigd. toen ik wist dat we hier moesten werken had ik een branch develop aangemaakt om vervolgens alles hierin te pushen. de werk dat ik had gemaakt ik mijn eigen repo kan je terug vinden via deze link<br>
 - https://github.com/MomandWiar/imkersLeiden

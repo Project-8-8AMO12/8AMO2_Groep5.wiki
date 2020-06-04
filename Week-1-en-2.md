@@ -1,23 +1,27 @@
 Zie document: Project 8 Backend 01 Oriëntatie
 
 # Takenlijst
-Gedaan door: 
-[In Github kun je Kanban boards aanmaken, een soort Trello Boards. Je vindt dit bovenaan in het menu onder Projects. Er is een board aangemaakt met als naam Takenlijst. Zet hierin de takenlijst die je vorige week gemaakt hebt. Iedere taak moet kort zijn (binnen een paar uur te realiseren) en gekoppeld worden aan 1 persoon. 
-Vermeld hieronder of dat gebeurd is en hoe dat ging]
+Gedaan door: Tolga en Momand
+De takenlijst is kort en te realizeren in een paar uur. Verder is de omschrijving duidelijk en kort.
 
 # Actoren en rechten
-Gedaan door: 
-[Zet hieronder de tabel met actoren die je vorige week gemaakt hebt.]
+Gedaan door: Tolga Guler
+Admin niveau	Rechten
+1.	Bezoeker	Recht om rond te kijken en om lid te worden.
+2.	Lid	Recht om een magazine te downloaden
+3.	Eigenaar	Recht om een magazine te uploaden en downloaden en kan inhoud op alle pagina’s veranderen.
+4.	Beheerder	Recht om eigenaren toe te voegen en te verwijderen en om inhoud op een pagina te veranderen
+
 
 # Evaluatie Oefen-repository aanmaken
-Gedaan door: 
-[Evalueer dan als groep hoe het gegaan is. Wat ging goed en wat niet? Hoe hebben jullie problemen opgelost? Welke afspraken hebben jullie gemaakt? Welke desktop app hebben jullie gekozen en waarom? Hoe is jullie kennis van github? Hebben jullie LinkedinLearning cursus gebruikt (https://www.linkedin.com/learning/learning-github) ? Waarom wel of niet?]
+Gedaan door: Ilias
+Alles ging goed. We make gebruik van de desktop app github desktop omdat we daar al eerder mee gewerkt hebben
+Momand en Tolga hadden al verstand van github. Ik heb er niet veel verstand van.
 
 # Desktop App
-Gedaan door: 
-[Kies als groep een desktop app die jullie willen gebruiken (github desktop, gitkraken et cetera). Vermeld hier welke je gekozen hebben en waarom]
+Gedaan door: Tolga Guler
+Wij hebben gekozen voor github desktop omdat wij al eerder hebben gewerkt met github desktop. Vandaar weten wij hoe github desktop werkt en hoe we het gebruiken.
 
 # Laravel Repo
-Gedaan door: 
-[Een persoon maakt een nieuwe Laravel 5.8 app aan en voeg dat toe aan deze repo. Zorg dat je deze met Git toevoegt (kan via een Git Desktop App, Command Line of PHPStorm). Vermeld hieronder hoe je het aan Git toegevoegd hebt.]
-
+Gedaan door: Momand Wiar
+Eerst heb ik de repository gecloned en een develop branch aangemaakt in de masters branch. Vervolgens heb ik een nieuwe laravel app gedownload op de plek waar de develop branch zit. Daarna heb ik alles gepushed.

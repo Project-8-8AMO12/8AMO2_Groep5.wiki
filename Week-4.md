@@ -26,4 +26,4 @@ we hielden geen stand-up
 verder met project
 
 **Verwacht obstakels/problemen zie je? Kan het team je helpen?**<br>
-git
+git waarschijnlijk

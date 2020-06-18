@@ -3,6 +3,7 @@ Zie document: Project 8 Backend 01 Oriëntatie
 # Takenlijst
 Gedaan door: Tolga en Momand<br>
 De takenlijst is kort en te realizeren in een paar uur. Verder is de omschrijving duidelijk en kort.
+We hebben de issues zo goed mogelijk gescheiden proberen te houden, zodat precies de personen die ergens beter in zijn de juiste issues kunnen maken.
 
 # Actoren en rechten
 Gedaan door: Tolga Guler<br>
@@ -15,8 +16,8 @@ Admin niveau Rechten<br>
 
 # Evaluatie Oefen-repository aanmaken
 Gedaan door: Ilias<br>
-Alles ging goed. We make gebruik van de desktop app github desktop omdat we daar al eerder mee gewerkt hebben
-Momand en Tolga hadden al verstand van github. Ik heb er niet veel verstand van.
+Alles ging goed. We maken gebruik van de desktop app github desktop omdat we daar al eerder mee gewerkt hebben.
+Momand en Tolga hadden al meer verstand van github, zei hebben het ook veel gebruikt tijdens hun stage. Ik heb er zelf minder verstand van.
 
 # Desktop App
 Gedaan door: Tolga Guler<br>
